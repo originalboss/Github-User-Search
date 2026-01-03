@@ -1,0 +1,68 @@
+body{
+    background-color: #E0A890;
+    font-size: 30px;
+    text-align: center;
+    height: 100vh;
+    text-transform: capitalize;
+
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+div.card{
+    background-color:aliceblue;
+    width: 800px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    transition-duration: 1s;
+}
+
+div.card.results{
+    background-color:aliceblue;
+    width: 800px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    transition-duration: 1s;
+     
+}
+
+
+div.interact{
+    display: flex;
+    justify-content: space-between;
+    /* justify-items: center; */
+    width: 600px;   
+}
+
+
+input{
+    font-size: 40px;
+    border-radius: 15px;
+}
+button{
+    width: 300px;
+    border-radius: 15px;
+}
+
+div.userInfo{
+    position: absolute;
+    margin-top: 300px;
+}
+
+p#errormsg.errormsg{
+    position: absolute;
+    margin-top: 100px;
+    width: 200px;
+    font-size: 32px;
+    color: red;
+}
